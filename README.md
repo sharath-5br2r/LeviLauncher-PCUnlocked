@@ -1,23 +1,13 @@
 # LeviLauncher
 
-A desktop launcher for **Minecraft Bedrock Edition (GDK / UWP)** on **Windows**.
+A cracked desktop launcher for **Minecraft Bedrock Edition (GDK / UWP)** on **Windows**.
 
 LeviLauncher helps you install, manage, isolate, mod, and launch Release or Preview builds while keeping content and tooling easier to organize.
-
-## Documentation
-
-- **User docs:** https://liteldev.github.io/LeviLauncher/
-- **中文文档：** https://liteldev.github.io/LeviLauncher/zh-CN/
-
-## Downloads
-
-- **GitHub Releases:** https://github.com/LiteLDev/LeviLauncher/releases
-- **Lanzou Cloud:** https://levimc.lanzoue.com/b016ke39hc (Password: `levi`)
 
 ## Requirements
 
 - Windows 10/11
-- A legitimate licensed copy of Minecraft Bedrock Edition
+- A crack from online fix, otherwise only trial will load
 - GDK: Microsoft Gaming Services and Microsoft GameInput available on the system
 - UWP: Windows Developer Mode and the UWP framework dependencies required by the package manifest
 
