@@ -7,7 +7,7 @@ LeviLauncher helps you install, manage, isolate, mod, and launch Release or Prev
 ## Requirements
 
 - Windows 10/11
-- A crack from online fix, otherwise only trial will load
+- I wont say anything for legal reasons
 - GDK: Microsoft Gaming Services and Microsoft GameInput available on the system
 - UWP: Windows Developer Mode and the UWP framework dependencies required by the package manifest
 
